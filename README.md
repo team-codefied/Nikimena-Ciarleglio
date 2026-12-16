@@ -1,6 +1,6 @@
 # Nikimena Ciarleglio author website
 
-Static site: one `index.html` with Home, Author Bio, Books, Contact and Privacy policy views, plus images in `assets/images`. No build step and no dependencies.
+Static site: one `index.html` with Home, Author Bio, Books, Contact and Privacy policy views, plus images in `assets/images` trailers in `assets/video` and songs in `assets/audio`. No build step and no dependencies.
 
 ## Deploy on Vercel
 
@@ -40,6 +40,14 @@ The form has no server. When a visitor fills it in, it prepares the message, ope
 ## Images
 
 Replace any file in `assets/images` with a new one of the same name. The covers are about 385 px tall; full-size covers (at least 1600 px tall) will look sharper.
+
+## Videos
+
+The 2 Three Kings trailers are in `assets/video` (MP4 with poster images) and play on the home page. Replace a file with one of the same name to update it.
+
+## Songs
+
+The 3 Anemikin songs are in `assets/audio` (MP3 with square cover art) and play on the home page under the trailers.
 
 ## Pages
 

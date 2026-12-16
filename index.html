@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nikimena Ciarleglio, author</title>
-<meta name="description" content="Official website of author Nikimena Ciarleglio. Discover The Three Kings, I Tre Re and Single or Spinster, read her story and get in touch.">
+<meta name="description" content="Official website of author Nikimena Ciarleglio. Discover The Three Kings, I Tre Re and Single or Spinster, watch the trailers, listen to the songs, read her story and get in touch.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nikimena Ciarleglio, author">
 <meta property="og:description" content="Discover The Three Kings, I Tre Re and Single or Spinster by Nikimena Ciarleglio.">
@@ -37,6 +37,17 @@ img{max-width:100%;display:block}
 :root[data-theme=dark] .lgl{display:none}:root[data-theme=dark] .lgd{display:block}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lgl{display:none}:root:not([data-theme=light]) .lgd{display:block}}
 [hidden]{display:none!important}
+.cv{position:relative}
+.flip{display:block;width:fit-content;margin:0 auto;perspective:1400px}
+.flip .in{display:grid;transition:transform .7s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d}
+.flip .fc,.flip .bc{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .bc{transform:rotateY(180deg)}
+@media (hover:hover){.flip:hover .in,.flip:focus-visible .in{transform:rotateY(180deg)}}
+.cv.on .flip .in{transform:rotateY(180deg)}
+.flb{display:none;position:absolute;right:10px;bottom:10px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:rgba(27,42,74,.88);color:#fff;font:700 13px/1 Lato,sans-serif;cursor:pointer}
+@media (hover:none){.flb{display:inline-flex;align-items:center}}
+.hint{display:block;text-align:center;font-size:13px;color:var(--mute);margin-top:10px}
+@media (hover:none){.hint{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -105,8 +116,7 @@ img{max-width:100%;display:block}
 .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
 .bk{display:flex;flex-direction:column;align-items:flex-start}
 .bk .cv{display:block;width:100%;background:var(--cvbg,var(--soft));border-radius:6px;padding:clamp(18px,3vw,34px);margin-bottom:18px}
-.bk .cv img{height:clamp(240px,26vw,330px);width:auto;margin:0 auto;border-radius:3px;box-shadow:0 18px 30px -16px rgba(16,22,40,.55);transition:transform .25s}
-.bk .cv:hover img{transform:translateY(-6px)}
+.bk .cv img{height:clamp(240px,26vw,330px);width:auto;margin:0 auto;border-radius:3px;box-shadow:0 18px 30px -16px rgba(16,22,40,.55)}
 .bk h3{font-size:28px}
 .bk p{color:var(--mute);margin:8px 0 18px;flex:1}
 .buy{background:var(--blue);color:#fff}
@@ -142,8 +152,7 @@ img{max-width:100%;display:block}
 .feat{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
 .feat:nth-child(even) .cv{order:2}
 .feat .cv{display:block;background:var(--soft);border-radius:8px;padding:clamp(22px,3vw,40px)}
-.feat .cv img{height:clamp(260px,28vw,360px);width:auto;margin:0 auto;border-radius:3px;box-shadow:0 18px 30px -16px rgba(16,22,40,.55);transition:transform .25s}
-.feat .cv:hover img{transform:translateY(-6px)}
+.feat .cv img{height:clamp(260px,28vw,360px);width:auto;margin:0 auto;border-radius:3px;box-shadow:0 18px 30px -16px rgba(16,22,40,.55)}
 .feat h3{font-size:clamp(32px,3.4vw,42px)}
 .feat .lb{font-size:14px;font-weight:700;color:var(--blue);margin:10px 0 14px}
 .feat .in{margin:0 0 14px;max-width:56ch;font-size:18px}
@@ -188,6 +197,74 @@ img{max-width:100%;display:block}
   <div class="wrap">
     <div class="head"><h2>Books by Nikimena</h2><a class="more" href="#books">See all books →</a></div>
     <div id="homeBooks"></div>
+  </div>
+</div>
+
+<style>
+.watch .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:clamp(24px,3vw,40px)}
+.watch h2{font-size:clamp(34px,4vw,50px)}
+.watch .head p{margin:10px 0 0;color:var(--mute);font-size:18px;max-width:52ch}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.vd video{width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;display:block}
+.vd h3{font-size:26px;margin:16px 0 4px}
+.vd p{margin:0;color:var(--mute);font-size:15px}
+.credit{margin:22px 0 0;color:var(--mute);font-size:14px}
+@media(max-width:760px){.vids{grid-template-columns:1fr}}
+</style>
+<div class="watch band" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="head"><div><h2>Watch the trailers</h2><p>Step into the world of The Three Kings before you open the first page.</p></div><a class="more" href="https://www.amazon.com/dp/B0GHZGP3L9" target="_blank" rel="noopener">Buy The Three Kings →</a></div>
+    <div class="vids">
+      <figure class="vd" style="margin:0">
+        <video controls preload="none" playsinline poster="assets/video/three-kings-trailer-1.jpg"><source src="assets/video/three-kings-trailer-1.mp4" type="video/mp4">Your browser cannot play this video.</video>
+        <h3>Trailer 1</h3><p>The Three Kings · 1 min 6 s</p>
+      </figure>
+      <figure class="vd" style="margin:0">
+        <video controls preload="none" playsinline poster="assets/video/three-kings-trailer-2.jpg"><source src="assets/video/three-kings-trailer-2.mp4" type="video/mp4">Your browser cannot play this video.</video>
+        <h3>Trailer 2</h3><p>The Three Kings · 1 min 35 s</p>
+      </figure>
+    </div>
+    <p class="credit">Trailers by Fabio Gati.</p>
+  </div>
+</div>
+
+<style>
+.songs .head{margin-bottom:clamp(24px,3vw,40px)}
+.songs h2{font-size:clamp(34px,4vw,50px)}
+.songs .head p{margin:10px 0 0;color:var(--mute);font-size:18px;max-width:56ch}
+.sg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.sg{background:var(--soft);border-radius:10px;padding:16px;display:flex;flex-direction:column}
+.sg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.sg h3{font-size:27px;margin:16px 4px 2px}
+.sg .by{margin:0 4px;font-size:14px;font-weight:700;color:var(--blue)}
+.sg .ln{margin:8px 4px 16px;color:var(--mute);font-size:15px;flex:1}
+.sg audio{width:100%;height:44px}
+@media(max-width:900px){.sg3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sg3{grid-template-columns:1fr}}
+</style>
+<div class="songs band">
+  <div class="wrap">
+    <div class="head"><h2>Listen to the songs</h2><p>Three songs by Anemikin, with lyrics taken from The Three Kings and the story of Rugiada in the Storm.</p></div>
+    <div class="sg3">
+      <figure class="sg" style="margin:0">
+        <img src="assets/audio/the-perfect-love.jpg" alt="Cover art for the song The Perfect Love by Anemikin" loading="lazy">
+        <h3>The Perfect Love</h3><p class="by">Anemikin · 3 min 21 s</p>
+        <p class="ln">Rugiada in the Storm says goodbye forever to Jona and Anika.</p>
+        <audio controls preload="none" src="assets/audio/the-perfect-love.mp3">Your browser cannot play this audio.</audio>
+      </figure>
+      <figure class="sg" style="margin:0">
+        <img src="assets/audio/confession-of-love.jpg" alt="Cover art for the song Confession of Love by Anemikin" loading="lazy">
+        <h3>Confession of Love</h3><p class="by">Anemikin · 1 min 48 s</p>
+        <p class="ln">Rugiada in the Storm to his Angy, in words taken from the book.</p>
+        <audio controls preload="none" src="assets/audio/confession-of-love.mp3">Your browser cannot play this audio.</audio>
+      </figure>
+      <figure class="sg" style="margin:0">
+        <img src="assets/audio/angel-of-my-heart.jpg" alt="Cover art for the song Angel of My Heart by Anemikin" loading="lazy">
+        <h3>Angel of My Heart</h3><p class="by">Anemikin · 4 min 25 s</p>
+        <p class="ln">The story of Rugiada in the Storm, told in lyrics from The Three Kings.</p>
+        <audio controls preload="none" src="assets/audio/angel-of-my-heart.mp3">Your browser cannot play this audio.</audio>
+      </figure>
+    </div>
   </div>
 </div>
 
@@ -396,19 +473,24 @@ form .btn{justify-self:start}
 const SITE = { email: "", facebook: "", instagram: "" };
 
 const BOOKS = [
-  { id:"tk", title:"The Three Kings", sub:"A Story of Brotherhood, Betrayal, and Redemption", label:"Novel · English · Kindle and paperback", intro:"An epic of brotherhood and chosen family. Two women escape to a remote island and find a wounded stranger who asks for blind trust. Their choice pulls them into a kingdom of poison, conspiracies and a contested crown, where loyalty alone makes three men kings.", line:"Brotherhood, betrayal and redemption in a war of crowns and hearts.", buy:"Buy on Amazon", url:"https://www.amazon.com/dp/B0GHZGP3L9", img:"assets/images/cover-the-three-kings.jpg", lang:"en",
+  { id:"tk", title:"The Three Kings", sub:"A Story of Brotherhood, Betrayal, and Redemption", label:"Novel · English · Kindle and paperback", ded:"Dedicated to Kostas Martakis", intro:"An epic of brotherhood and chosen family. Two women escape to a remote island and find a wounded stranger who asks for blind trust. Their choice pulls them into a kingdom of poison, conspiracies and a contested crown, where loyalty alone makes three men kings.", line:"Brotherhood, betrayal and redemption in a war of crowns and hearts.", buy:"Buy on Amazon", url:"https://www.amazon.com/dp/B0GHZGP3L9", img:"assets/images/cover-the-three-kings.jpg", back:"assets/images/back-the-three-kings.jpg", lang:"en",
     blurb:"Alba and Anika are sisters by heart, not by blood. When Anika's heart breaks, they flee to a remote island where no man can reach them. Or so they believe. In the rain they find Kira, wounded and on the run, who asks for blind trust and no questions. That dangerous pact pulls them into a kingdom of poison, conspiracy and a contested crown, where three men become kings through loyalty alone. An epic of chosen family, betrayal and redemption." },
-  { id:"itr", title:"I Tre Re", sub:"Una storia di fratellanza, tradimento e redenzione", label:"Romanzo · Italiano · Kindle", ded:"Dedicated to Kostas Martakis", intro:"The original Italian edition of The Three Kings, where the story of Alba, Anika and three future kings first came to life. Love, mystery, faith and redemption, told in the language Nikimena first wrote it in.", line:"The original Italian edition of The Three Kings.", buy:"Acquista su Amazon", url:"https://www.amazon.com/dp/B0FK1C5QZR", img:"assets/images/cover-i-tre-re.jpg", lang:"it",
+  { id:"itr", title:"I Tre Re", sub:"Una storia di fratellanza, tradimento e redenzione", label:"Romanzo · Italiano · Kindle", ded:"Dedicated to Kostas Martakis", intro:"The original Italian edition of The Three Kings, where the story of Alba, Anika and three future kings first came to life. Love, mystery, faith and redemption, told in the language Nikimena first wrote it in.", line:"The original Italian edition of The Three Kings.", buy:"Acquista su Amazon", url:"https://www.amazon.com/dp/B0FK1C5QZR", img:"assets/images/cover-i-tre-re.jpg", back:"assets/images/back-i-tre-re.jpg", lang:"it",
     blurb:"Alba e Anika sono sorelle di cuore, non di sangue. Quando il cuore di Anika va in pezzi, le due amiche fuggono su un'isola remota dove nessun uomo potrà raggiungerle. O almeno così credono. Sotto la pioggia trovano Kira, ferito e in fuga, che chiede fiducia cieca e nessuna domanda. Quel patto pericoloso le trascina in un regno di veleni, congiure e una corona contesa, dove tre uomini diventano re per lealtà. Un romanzo di famiglia scelta, tradimento e redenzione." },
-  { id:"sos", title:"Single or Spinster", sub:"", label:"Non-fiction · English · Kindle", intro:"A witty, clear-eyed look at modern love. Nikimena asks why society turns independence into judgment, and how the labels we carry shape the way we choose and love. Not a guide to finding love at all costs, but to understanding yourself.", line:"A witty look at love, labels and the freedom to choose.", buy:"Buy on Amazon", url:"https://www.amazon.com/dp/B0GP9VP7GY", img:"assets/images/cover-single-or-spinster.jpg", lang:"en",
+  { id:"sos", title:"Single or Spinster", sub:"", label:"Non-fiction · English · Kindle", intro:"A witty, clear-eyed look at modern love. Nikimena asks why society turns independence into judgment, and how the labels we carry shape the way we choose and love. Not a guide to finding love at all costs, but to understanding yourself.", line:"A witty look at love, labels and the freedom to choose.", buy:"Buy on Amazon", url:"https://www.amazon.com/dp/B0GP9VP7GY", img:"assets/images/cover-single-or-spinster.jpg", back:"assets/images/back-single-or-spinster.jpg", lang:"en",
     blurb:"Being single is a condition. Being a spinster is a label. In Single or Spinster, Nikimena Ciarleglio explores how modern society turns independence into judgment and personal choice into social pressure. With clarity, irony and psychological insight, she uncovers the hidden patterns, expectations and emotional traps that shape today's relationships. This is not a guide to finding love at all costs. It is an invitation to understand yourself, your choices and your heart. Because being single is not a failure." }
 ];
 const ext = 'target="_blank" rel="noopener"';
 const alt = b => `Cover of ${b.title} by Nikimena Ciarleglio`;
+const cover = b => `<div class="cv">
+      <a class="flip" href="${b.url}" ${ext} aria-label="${b.title} on Amazon"><span class="in"><img class="fc" src="${b.img}" alt="${alt(b)}"><img class="bc" src="${b.back}" alt="Back cover of ${b.title}" loading="lazy"></span></a>
+      <button class="flb" type="button" aria-pressed="false">See back cover</button>
+      <span class="hint">Hover to see the back cover</span>
+    </div>`;
 
 document.getElementById("homeBooks").innerHTML = BOOKS.map(b => `
   <article class="feat">
-    <a class="cv" href="${b.url}" ${ext} aria-label="${b.title} on Amazon"><img src="${b.img}" alt="${alt(b)}"></a>
+    ${cover(b)}
     <div>
       <h3>${b.title}</h3>
       <p class="lb">${b.label}</p>
@@ -420,7 +502,7 @@ document.getElementById("homeBooks").innerHTML = BOOKS.map(b => `
 
 document.getElementById("authorBooks").innerHTML = BOOKS.map(b => `
   <article class="bk">
-    <a class="cv" href="${b.url}" ${ext} aria-label="${b.title} on Amazon"><img src="${b.img}" alt="${alt(b)}"></a>
+    ${cover(b)}
     <h3>${b.title}</h3><p>${b.line}</p>
     ${b.ded ? `<p class="ded">${b.ded}</p>` : ""}
     <a class="btn buy" href="${b.url}" ${ext}>${b.buy}</a>
@@ -428,7 +510,7 @@ document.getElementById("authorBooks").innerHTML = BOOKS.map(b => `
 
 document.getElementById("cards").innerHTML = BOOKS.map(b => `
   <article class="card">
-    <a class="cv" href="${b.url}" ${ext} aria-label="${b.title} on Amazon"><img src="${b.img}" alt="${alt(b)}"></a>
+    ${cover(b)}
     <div lang="${b.lang}">
       <h2>${b.title}</h2>${b.sub ? `<p class="st">${b.sub}</p>` : ""}
       <p class="lb">${b.label}</p>
@@ -467,6 +549,13 @@ function show() {
 window.addEventListener("hashchange", show);
 menu.addEventListener("click", () => { const o = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", String(o)); });
 show();
+document.querySelectorAll(".flb").forEach(btn => btn.addEventListener("click", () => {
+  const cv = btn.closest(".cv"), on = cv.classList.toggle("on");
+  btn.setAttribute("aria-pressed", String(on)); btn.textContent = on ? "See front cover" : "See back cover";
+}));
+const media = document.querySelectorAll("video, audio");
+media.forEach(v => v.addEventListener("play", () => media.forEach(o => { if (o !== v) o.pause(); })));
+window.addEventListener("hashchange", () => media.forEach(v => v.pause()));
 
 const f = document.getElementById("cf"), done = document.getElementById("cf-done"), err = document.getElementById("cf-err");
 const val = id => document.getElementById(id).value.trim();
