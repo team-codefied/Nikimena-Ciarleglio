@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nikimena Ciarleglio, author</title>
+<meta name="description" content="Official website of author Nikimena Ciarleglio. Discover The Three Kings, I Tre Re and Single or Spinster, watch the trailers, listen to the songs, read her story and get in touch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nikimena Ciarleglio, author">
+<meta property="og:description" content="Discover The Three Kings, I Tre Re and Single or Spinster by Nikimena Ciarleglio.">
+<meta property="og:image" content="/assets/images/nikimena-ciarleglio-author.jpg">
+<link rel="icon" type="image/png" href="/assets/images/favicon.png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, literary and elegant, calm
+   IDEA a hardcover jacket: navy cloth bands, white title page, gold-stamped details
+   PICTURE her portrait framed like a jacket flap photo, beside her name, covers on a shelf below
+   COLOUR navy #1B2A4A dominant, her monogram blue #1E4F9C support, coral #E0625A accent, gold for stamped marks
+   TYPE Cormorant Garamond 600 display + Lato text
+   LAYOUT laptop: navy hero, name left, portrait right; phone: portrait, name, buttons, then stacked sections */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1626);--soft:light-dark(#f6f4f0,#152038);--ink:light-dark(#1f2330,#ecedf2);--mute:light-dark(#5d6375,#a9afc0);--navy:#1B2A4A;--blue:light-dark(#002498,#9db0f2);--coral:#E0625A;--gold:#C9A24A;--line:light-dark(#e4e1da,#26324d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+a{color:var(--blue)}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;font:700 15px/1 Lato,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.lg img{height:100%;width:auto}
+.lgd{display:none}
+:root[data-theme=dark] .lgl{display:none}:root[data-theme=dark] .lgd{display:block}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .lgl{display:none}:root:not([data-theme=light]) .lgd{display:block}}
+[hidden]{display:none!important}
+.cv{position:relative}
+.flip{display:block;width:fit-content;margin:0 auto;perspective:1400px}
+.flip .in{display:grid;transition:transform .7s cubic-bezier(.3,.7,.3,1);transform-style:preserve-3d}
+.flip .fc,.flip .bc{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .bc{transform:rotateY(180deg)}
+@media (hover:hover){.flip:hover .in,.flip:focus-visible .in{transform:rotateY(180deg)}}
+.cv.on .flip .in{transform:rotateY(180deg)}
+.flb{display:none;position:absolute;right:10px;bottom:10px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:rgba(27,42,74,.88);color:#fff;font:700 13px/1 Lato,sans-serif;cursor:pointer}
+@media (hover:none){.flb{display:inline-flex;align-items:center}}
+.hint{display:block;text-align:center;font-size:13px;color:var(--mute);margin-top:10px}
+@media (hover:none){.hint{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:light-dark(#fff,#0f1626);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;min-height:68px;padding-inline:max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;color:var(--blue);text-decoration:none;margin-right:auto}
+.brand .lg{height:46px;display:flex}
+.brand span{font:600 24px/1 "Cormorant Garamond",Georgia,serif;color:var(--ink);white-space:nowrap}
+.nav{display:flex;gap:4px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:10px 14px;border-radius:8px}
+.nav a:hover{color:var(--blue)}
+.nav a[aria-current=page]{color:var(--blue);box-shadow:inset 0 -2px 0 var(--blue);border-radius:0}
+.soc{display:flex;gap:4px}
+.soc a{width:44px;height:44px;display:grid;place-items:center;color:var(--blue);border-radius:50%}
+.soc a:hover{color:var(--coral)}
+.soc svg{width:22px;height:22px}
+.soc a[aria-disabled]{cursor:default}
+.menu{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--ink);cursor:pointer}
+@media(max-width:760px){.menu{display:grid;place-items:center}.nav{position:absolute;left:0;right:0;top:68px;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px;display:none}.nav.open{display:flex}.brand span{font-size:20px}}
+@media(max-width:400px){.brand span{display:none}}
+</style>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#home" aria-label="Nikimena Ciarleglio, home"><span class="lg"><img class="lgl" src="assets/images/nikimena-logo-blue.png" alt=""><img class="lgd" src="assets/images/nikimena-logo-white.png" alt=""></span><span>Nikimena Ciarleglio</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home" data-to="home">Home</a>
+      <a href="#author" data-to="author">Author Bio</a>
+      <a href="#books" data-to="books">Books</a>
+      <a href="#contact" data-to="contact">Contact</a>
+    </nav>
+    <div class="soc" data-soc></div>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HOME -->
+<section data-page="home">
+<style>
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,6.4vw,80px);color:#fff}
+.hero .sub{font-size:19px;color:#d6dbe6;margin:18px 0 26px;max-width:32em}
+.quote{font:italic 500 clamp(22px,2.4vw,28px)/1.3 "Cormorant Garamond",Georgia,serif;color:#fff;margin:0 0 30px;padding-left:20px;border-left:2px solid var(--gold)}
+.quote b{color:var(--gold);font-weight:600}
+.hero .btn{background:#fff;color:var(--navy)}
+.hero .btn:hover{background:var(--coral);color:#fff}
+.hero .btn.ghost{background:none;color:#fff;border-color:rgba(255,255,255,.55);margin-left:10px}
+.hero .btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.flap{position:relative;justify-self:end;width:min(100%,430px)}
+.flap img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.flap::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);border-radius:6px;z-index:-1}
+.flap{z-index:0}
+@media(max-width:720px){.hero .wrap{grid-template-columns:1fr}.flap{justify-self:start;width:min(78%,340px);order:-1}.hero .btn.ghost{margin:10px 0 0}}
+.about{background:var(--soft)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,5vw,72px)}
+.about h2,.shelf h2{font-size:clamp(34px,4vw,48px)}
+.about .lead{font:italic 500 24px/1.35 "Cormorant Garamond",Georgia,serif;color:var(--mute);margin-top:16px}
+.about .txt p{margin:0 0 1.1em;max-width:66ch}
+@media(max-width:720px){.about .wrap{grid-template-columns:1fr}}
+.shelf .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:36px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.bk{display:flex;flex-direction:column;align-items:flex-start}
+.bk .cv{display:block;width:100%;background:var(--cvbg,var(--soft));border-radius:6px;padding:clamp(18px,3vw,34px);margin-bottom:18px}
+.bk .cv img{height:clamp(240px,26vw,330px);width:auto;margin:0 auto;border-radius:3px;box-shadow:0 18px 30px -16px rgba(16,22,40,.55)}
+.bk h3{font-size:28px}
+.bk p{color:var(--mute);margin:8px 0 18px;flex:1}
+.buy{background:var(--blue);color:#fff}
+.buy:hover{background:var(--coral);color:#fff}
+.more{font-weight:700;text-decoration:none}
+@media(max-width:820px){.row{grid-template-columns:1fr;gap:44px}.bk{max-width:420px}}
+</style>
+<div class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Nikimena Ciarleglio</h1>
+      <p class="sub">Author of The Three Kings and Single or Spinster. Stories that cross genres, challenge conventions and stay with you.</p>
+      <p class="quote"><b>“</b>Fear is the first step toward error.<b>”</b></p>
+      <a class="btn" href="#books">Explore the books</a><a class="btn ghost" href="#author">Meet Nikimena</a>
+    </div>
+    <figure class="flap" style="margin:0"><img src="assets/images/nikimena-ciarleglio-author.jpg" alt="Portrait of author Nikimena Ciarleglio" width="720" height="1080"></figure>
+  </div>
+</div>
+
+<style>
+.why{background:var(--soft)}
+.why .head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,64px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.why h2,.shelf h2,.langs h2,.cta h2{font-size:clamp(34px,4vw,50px)}
+.why .head p{margin:0;color:var(--mute);font-size:18px;max-width:58ch}
+.pill3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}
+.pl{background:var(--bg);border-radius:10px;padding:28px 26px;border-top:3px solid var(--gold)}
+.pl h3{font-size:27px;margin-bottom:10px}
+.pl p{margin:0;color:var(--mute)}
+.why .go{margin:28px 0 0;font-weight:700}
+.why .go a{text-decoration:none}
+@media(max-width:820px){.why .head,.pill3{grid-template-columns:1fr}}
+.shelf .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:clamp(28px,4vw,48px)}
+.feat{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line)}
+.feat:nth-child(even) .cv{order:2}
+.feat .cv{display:block;background:var(--soft);border-radius:8px;padding:clamp(22px,3vw,40px)}
+.feat .cv img{height:clamp(260px,28vw,360px);width:auto;margin:0 auto;border-radius:3px;box-shadow:0 18px 30px -16px rgba(16,22,40,.55)}
+.feat h3{font-size:clamp(32px,3.4vw,42px)}
+.feat .lb{font-size:14px;font-weight:700;color:var(--blue);margin:10px 0 14px}
+.feat .in{margin:0 0 14px;max-width:56ch;font-size:18px}
+.ded{font:italic 500 21px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--mute);margin:0 0 20px;padding-left:14px;border-left:2px solid var(--gold)}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.btn.line{border-color:var(--blue);color:var(--blue);background:none}
+.btn.line:hover{background:var(--blue);color:#fff}
+@media(max-width:760px){.feat{grid-template-columns:1fr}.feat:nth-child(even) .cv{order:0}.feat .cv{max-width:380px}}
+.motto{background:var(--navy);color:#fff;text-align:center}
+.motto blockquote{margin:0 auto;max-width:900px;font:italic 500 clamp(36px,5.4vw,68px)/1.1 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+.motto blockquote b{color:var(--gold);font-weight:600}
+.motto p{color:#d6dbe6;margin:22px auto 0;max-width:52ch}
+.langs .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.langs .sub{color:var(--mute);font-size:18px;margin:14px 0 0}
+.lg3{display:grid;gap:14px}
+.lng{display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+.lng .cd{font:600 30px/1 "Cormorant Garamond",Georgia,serif;color:var(--blue);text-align:center}
+.lng b{display:block;font-size:17px}
+.lng span{color:var(--mute);font-size:15px}
+@media(max-width:760px){.langs .wrap{grid-template-columns:1fr}}
+.cta{background:var(--soft)}
+.cta .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px}
+.cta p{margin:10px 0 0;color:var(--mute);font-size:18px;max-width:52ch}
+</style>
+
+<div class="why band">
+  <div class="wrap">
+    <div class="head">
+      <h2>Why Nikimena writes</h2>
+      <p>An economist by training and a poet since childhood, Nikimena writes with one clear purpose: to say what is true, question what everyone accepts, and leave readers thinking about what really matters.</p>
+    </div>
+    <div class="pill3">
+      <div class="pl"><h3>To tell the truth</h3><p>She writes to communicate truth with emotional honesty, whether the story is an epic of kings or a witty look at modern love.</p></div>
+      <div class="pl"><h3>To challenge conventions</h3><p>Known for thinking outside the box, she crosses genres freely and questions the labels and expectations people live with.</p></div>
+      <div class="pl"><h3>To connect with readers</h3><p>From social justice to personal growth, she uses every book to start a conversation and inspire readers to reflect.</p></div>
+    </div>
+    <p class="go"><a href="#author">Read her full story →</a></p>
+  </div>
+</div>
+
+<div class="shelf band">
+  <div class="wrap">
+    <div class="head"><h2>Books by Nikimena</h2><a class="more" href="#books">See all books →</a></div>
+    <div id="homeBooks"></div>
+  </div>
+</div>
+
+<style>
+.watch .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:clamp(24px,3vw,40px)}
+.watch h2{font-size:clamp(34px,4vw,50px)}
+.watch .head p{margin:10px 0 0;color:var(--mute);font-size:18px;max-width:52ch}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.vd video{width:100%;aspect-ratio:16/9;background:#000;border-radius:8px;display:block}
+.vd h3{font-size:26px;margin:16px 0 4px}
+.vd p{margin:0;color:var(--mute);font-size:15px}
+.credit{margin:22px 0 0;color:var(--mute);font-size:14px}
+@media(max-width:760px){.vids{grid-template-columns:1fr}}
+</style>
+<div class="watch band" style="background:var(--soft)">
+  <div class="wrap">
+    <div class="head"><div><h2>Watch the trailers</h2><p>Step into the world of The Three Kings before you open the first page.</p></div><a class="more" href="https://www.amazon.com/dp/B0GHZGP3L9" target="_blank" rel="noopener">Buy The Three Kings →</a></div>
+    <div class="vids">
+      <figure class="vd" style="margin:0">
+        <video controls preload="none" playsinline poster="assets/video/three-kings-trailer-1.jpg"><source src="assets/video/three-kings-trailer-1.mp4" type="video/mp4">Your browser cannot play this video.</video>
+        <h3>Trailer 1</h3><p>The Three Kings · 1 min 6 s</p>
+      </figure>
+      <figure class="vd" style="margin:0">
+        <video controls preload="none" playsinline poster="assets/video/three-kings-trailer-2.jpg"><source src="assets/video/three-kings-trailer-2.mp4" type="video/mp4">Your browser cannot play this video.</video>
+        <h3>Trailer 2</h3><p>The Three Kings · 1 min 35 s</p>
+      </figure>
+    </div>
+    <p class="credit">Trailers by Fabio Gati.</p>
+  </div>
+</div>
+
+<style>
+.songs .head{margin-bottom:clamp(24px,3vw,40px)}
+.songs h2{font-size:clamp(34px,4vw,50px)}
+.songs .head p{margin:10px 0 0;color:var(--mute);font-size:18px;max-width:56ch}
+.sg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px)}
+.sg{background:var(--soft);border-radius:10px;padding:16px;display:flex;flex-direction:column}
+.sg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.sg h3{font-size:27px;margin:16px 4px 2px}
+.sg .by{margin:0 4px;font-size:14px;font-weight:700;color:var(--blue)}
+.sg .ln{margin:8px 4px 16px;color:var(--mute);font-size:15px;flex:1}
+.sg audio{width:100%;height:44px}
+@media(max-width:900px){.sg3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sg3{grid-template-columns:1fr}}
+</style>
+<div class="songs band">
+  <div class="wrap">
+    <div class="head"><h2>Listen to the songs</h2><p>Three songs by Anemikin, with lyrics taken from The Three Kings and the story of Rugiada in the Storm.</p></div>
+    <div class="sg3">
+      <figure class="sg" style="margin:0">
+        <img src="assets/audio/the-perfect-love.jpg" alt="Cover art for the song The Perfect Love by Anemikin" loading="lazy">
+        <h3>The Perfect Love</h3><p class="by">Anemikin · 3 min 21 s</p>
+        <p class="ln">Rugiada in the Storm says goodbye forever to Jona and Anika.</p>
+        <audio controls preload="none" src="assets/audio/the-perfect-love.mp3">Your browser cannot play this audio.</audio>
+      </figure>
+      <figure class="sg" style="margin:0">
+        <img src="assets/audio/confession-of-love.jpg" alt="Cover art for the song Confession of Love by Anemikin" loading="lazy">
+        <h3>Confession of Love</h3><p class="by">Anemikin · 1 min 48 s</p>
+        <p class="ln">Rugiada in the Storm to his Angy, in words taken from the book.</p>
+        <audio controls preload="none" src="assets/audio/confession-of-love.mp3">Your browser cannot play this audio.</audio>
+      </figure>
+      <figure class="sg" style="margin:0">
+        <img src="assets/audio/angel-of-my-heart.jpg" alt="Cover art for the song Angel of My Heart by Anemikin" loading="lazy">
+        <h3>Angel of My Heart</h3><p class="by">Anemikin · 4 min 25 s</p>
+        <p class="ln">The story of Rugiada in the Storm, told in lyrics from The Three Kings.</p>
+        <audio controls preload="none" src="assets/audio/angel-of-my-heart.mp3">Your browser cannot play this audio.</audio>
+      </figure>
+    </div>
+  </div>
+</div>
+
+<div class="motto band">
+  <blockquote><b>“</b>Fear is the first step toward error.<b>”</b></blockquote>
+  <p>Nikimena's personal motto, shaped by experience, and the belief behind every story she tells.</p>
+</div>
+
+<div class="langs band">
+  <div class="wrap">
+    <div>
+      <h2>One story, more than one language</h2>
+      <p class="sub">Nikimena first wrote I Tre Re in Italian, then brought it to English readers as The Three Kings. She is now translating her work into Greek.</p>
+    </div>
+    <div class="lg3">
+      <div class="lng"><div class="cd">IT</div><div><b>I Tre Re</b><span>The original Italian edition</span></div></div>
+      <div class="lng"><div class="cd">EN</div><div><b>The Three Kings and Single or Spinster</b><span>Available in English on Amazon</span></div></div>
+      <div class="lng"><div class="cd">EL</div><div><b>Greek translation</b><span>In progress</span></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="cta band">
+  <div class="wrap">
+    <div><h2>Book clubs, interviews and events</h2><p>Nikimena welcomes messages from readers, book clubs, journalists and event organisers.</p></div>
+    <a class="btn buy" href="#contact">Get in touch</a>
+  </div>
+</div>
+</section>
+
+<!-- AUTHOR -->
+<section data-page="author" hidden>
+<style>
+.ab .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);align-items:start}
+.ab .pic{position:sticky;top:96px}
+.ab .pic img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:6px}
+.ab .pic p{font:italic 500 22px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--mute);margin:18px 0 0;padding-left:14px;border-left:2px solid var(--gold)}
+.ab .txt p{margin:0 0 1.15em;max-width:66ch;font-size:18px}
+.ab .txt p:first-child::first-letter{font:600 64px/.8 "Cormorant Garamond",Georgia,serif;float:left;margin:6px 10px 0 0;color:var(--blue)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:30px 0}
+.fc{background:var(--soft);border-radius:10px;padding:18px 20px}
+.fc b{display:block;font:600 26px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--blue);margin-bottom:4px}
+.fc span{font-size:15px;color:var(--mute)}
+@media(max-width:760px){.ab .wrap{grid-template-columns:1fr}.ab .pic{position:static;max-width:320px}.facts{grid-template-columns:1fr}}
+</style>
+<div class="ph band"><div class="wrap"><h1>About Nikimena</h1><p>An economist by training, a storyteller since childhood.</p></div></div>
+<div class="ab band"><div class="wrap">
+  <div class="pic"><img src="assets/images/nikimena-ciarleglio-author.jpg" alt="Portrait of author Nikimena Ciarleglio"><p>“Fear is the first step toward error.”</p></div>
+  <div>
+    <div class="txt">
+      <p>Nikimena is a complex and eclectic storyteller who has been writing since childhood. Known for thinking outside the box, she blends her sharp insight with creativity to craft unique works that cross genres.</p>
+      <p>Her passion for writing began in elementary school, encouraged by a teacher who recognized her gift for poetry. Since then, she has written everything from finance guides to humorous reflections on singleness, and most recently, an imaginative fantasy rich with personal meaning. Her work often includes poetry, reflecting her lifelong love for the art form.</p>
+      <p>Holding two degrees in economics, Nikimena combines intellectual depth with emotional honesty. She writes with a clear purpose: to communicate truth, challenge conventions, and inspire readers to reflect on what truly matters.</p>
+      <p>Her life philosophy, shaped by experience, is captured in her personal motto: “Fear is the first step toward error.” Guided by this belief, she approaches writing as a way to connect with readers on topics ranging from social justice to personal growth.</p>
+      <p>Nikimena continues to expand her literary work, translating her latest book into English and Greek. Dedicated to creativity, authenticity, and connection, she invites readers into stories that are as unconventional and thought-provoking as she is.</p>
+    </div>
+    <div class="facts">
+      <div class="fc"><b>2 degrees</b><span>in economics</span></div>
+      <div class="fc"><b>3 books</b><span>on Amazon in English and Italian</span></div>
+      <div class="fc"><b>Poetry</b><span>her first love, since elementary school</span></div>
+    </div>
+    <div class="acts"><a class="btn buy" href="#books">Explore her books</a><a class="btn line" href="https://www.amazon.com/e/B0FKQML7KH" target="_blank" rel="noopener">Amazon author page</a></div>
+  </div>
+</div></div>
+<div class="band" style="background:var(--soft)"><div class="wrap">
+  <div class="shelf"><div class="head"><h2 style="font-size:clamp(34px,4vw,50px)">Books by Nikimena</h2><a class="more" href="#books">Read the blurbs →</a></div></div>
+  <div class="row" id="authorBooks" style="--cvbg:var(--bg)"></div>
+</div></div>
+</section>
+
+<!-- BOOKS -->
+<section data-page="books" hidden>
+<style>
+.ph{background:var(--navy);color:#fff}
+.ph h1{font-size:clamp(44px,6vw,72px);color:#fff}
+.ph p{color:#d6dbe6;margin:12px 0 0;font-size:19px}
+.card{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--gold)}
+.card:first-child{border-top:0;padding-top:0}
+.card .cv{background:var(--soft);border-radius:6px;padding:28px;display:block}
+.card .cv img{height:340px;width:auto;margin:0 auto;border-radius:3px;box-shadow:0 18px 30px -16px rgba(16,22,40,.55)}
+.card h2{font-size:clamp(34px,4vw,46px)}
+.card .st{font:italic 500 22px/1.3 "Cormorant Garamond",Georgia,serif;color:var(--mute);margin:8px 0 0}
+.card .lb{font-size:14px;font-weight:700;color:var(--blue);margin:14px 0 18px}
+.card .ded{margin-top:-4px}
+.card .bl{margin:0 0 26px;max-width:62ch}
+.au{text-align:center;margin-top:8px}
+@media(max-width:760px){.card{grid-template-columns:1fr}.card .cv{max-width:340px}.card .cv img{height:300px}}
+</style>
+<div class="ph band"><div class="wrap"><h1>Books</h1><p>Stories that challenge conventions, in English and Italian.</p></div></div>
+<div class="band"><div class="wrap"><div id="cards"></div>
+<p class="au"><a class="more" href="https://www.amazon.com/e/B0FKQML7KH" target="_blank" rel="noopener">More about Nikimena on Amazon →</a></p></div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-page="contact" hidden>
+<style>
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:clamp(28px,5vw,72px);align-items:start}
+form{display:grid;gap:18px;background:var(--soft);padding:clamp(20px,3vw,36px);border-radius:10px}
+.f2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label{display:grid;gap:6px;font-weight:700;font-size:15px}
+input,textarea{font:16px/1.5 Lato,sans-serif;color:var(--ink);background:var(--bg);border:1px solid light-dark(#c9c6be,#33415f);border-radius:8px;padding:12px 14px;width:100%}
+textarea{min-height:170px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px}
+.chk input{width:20px;height:20px;margin-top:3px;flex:none}
+.err{color:var(--coral);font-size:14px;font-weight:700;min-height:1em;margin:0}
+form .btn{justify-self:start}
+.hp{position:absolute;left:-9999px}
+.done{background:var(--soft);border-radius:10px;padding:clamp(20px,3vw,36px)}
+.done h2{font-size:34px;margin-bottom:10px}
+.done pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:14px;font:15px/1.5 Lato,sans-serif;max-height:260px;overflow:auto}
+.done .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn.line{border-color:var(--blue);color:var(--blue);background:none}
+.side img{width:160px;height:160px;border-radius:50%;object-fit:cover;object-position:50% 22%;margin-bottom:18px}
+.side h2{font-size:30px;margin-bottom:10px}
+.side p{margin:0 0 14px;color:var(--mute)}
+.side .soc{gap:8px;flex-direction:column;align-items:flex-start}
+.side .soc a{width:auto;height:44px;border-radius:8px;gap:10px;display:flex;color:var(--ink);text-decoration:none;font-weight:700}
+.side .soc a svg{color:var(--blue)}
+@media(max-width:760px){.ct .wrap{grid-template-columns:1fr}.f2{grid-template-columns:1fr}}
+</style>
+<div class="ph band"><div class="wrap"><h1>Get in touch</h1><p>For readers, book clubs, interviews and events, Nikimena would love to hear from you.</p></div></div>
+<div class="ct band"><div class="wrap">
+  <div>
+    <form id="cf" novalidate>
+      <div class="f2">
+        <label for="cf-name">Name *<input id="cf-name" name="name" autocomplete="name" required></label>
+        <label for="cf-email">Email *<input id="cf-email" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <label for="cf-subject">Subject<input id="cf-subject" name="subject"></label>
+      <label for="cf-msg">Message *<textarea id="cf-msg" name="message" required></textarea></label>
+      <input class="hp" id="cf-web" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="chk" for="cf-ok"><input id="cf-ok" type="checkbox" required><span>I agree that my details are used to reply to my message, as described in the <a href="#privacy">Privacy policy</a>.</span></label>
+      <p class="err" id="cf-err" role="alert"></p>
+      <button class="btn buy" type="submit">Send message</button>
+    </form>
+    <div class="done" id="cf-done" hidden>
+      <h2>Your message is ready</h2>
+      <p id="cf-note"></p>
+      <pre id="cf-text"></pre>
+      <div class="acts"><a class="btn buy" id="cf-mail" href="#">Open in your email app</a><button class="btn line" id="cf-copy" type="button">Copy message</button><button class="btn line" id="cf-new" type="button">Write another</button></div>
+    </div>
+  </div>
+  <aside class="side">
+    <img src="assets/images/nikimena-ciarleglio-author.jpg" alt="Portrait of author Nikimena Ciarleglio">
+    <h2>Nikimena Ciarleglio</h2>
+    <p data-mailline hidden>Email: <a data-mail href="#"></a></p>
+    <div class="soc" data-soc data-long></div>
+  </aside>
+</div></div>
+</section>
+
+<!-- PRIVACY -->
+<section data-page="privacy" hidden>
+<style>
+.pv .wrap{max-width:760px}
+.pv h2{font-size:30px;margin:34px 0 10px}
+.pv p,.pv li{max-width:68ch}
+.pv .upd{color:var(--mute);font-size:15px}
+</style>
+<div class="ph band"><div class="wrap"><h1>Privacy policy</h1><p>How this website handles your personal data.</p></div></div>
+<div class="pv band"><div class="wrap">
+  <p class="upd">Last updated 10 December 2026</p>
+  <p>This website belongs to the author Nikimena Ciarleglio, who is responsible for the personal data collected through it.</p>
+  <h2>What is collected</h2>
+  <p>The site collects personal data only when you write through the contact form: your name, your email address, the subject and your message. There are no accounts, no newsletter and no advertising or tracking cookies.</p>
+  <h2>Why it is used</h2>
+  <p>Your details are used only to read and reply to your message. The legal basis is your consent, given with the checkbox on the form. They are never sold or shared for marketing.</p>
+  <h2>How long it is kept</h2>
+  <p>Messages are kept only as long as needed to answer you and follow up on your request, then deleted.</p>
+  <h2>Other services</h2>
+  <ul>
+    <li>Fonts are loaded from Google Fonts, which receives your IP address to deliver them.</li>
+    <li>Links to Amazon, Facebook and Instagram take you to those sites, where their own privacy policies apply.</li>
+  </ul>
+  <h2>Your rights</h2>
+  <p>You can ask to see, correct or delete your data, or withdraw your consent, at any time by writing through the <a href="#contact">contact page</a>. You can also complain to your local data protection authority.</p>
+</div></div>
+</section>
+
+</main>
+
+<style>
+.foot{background:var(--navy);color:#d6dbe6;text-align:center}
+.foot .lg{height:96px;display:flex;justify-content:center;color:#fff;margin-bottom:22px}
+.foot nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px;margin-bottom:14px}
+.foot nav a{color:#fff;text-decoration:none;font-weight:700;padding:10px 12px}
+.foot nav a:hover{color:var(--coral)}
+.foot .soc{justify-content:center}
+.foot .soc a{color:#fff}
+.foot .soc a:hover{color:var(--coral)}
+.foot .ml a{color:#fff}
+.foot small{display:block;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:14px}
+.foot small a{color:#d6dbe6}
+</style>
+<footer class="foot band">
+  <div class="lg"><img src="assets/images/nikimena-logo-white.png" alt="Nikimena monogram"></div>
+  <nav aria-label="Footer"><a href="#home">Home</a><a href="#author">Author Bio</a><a href="#books">Books</a><a href="#contact">Contact</a></nav>
+  <div class="soc" data-soc></div>
+  <p class="ml" data-mailline hidden><a data-mail href="#"></a></p>
+  <small>© 2026 Nikimena Ciarleglio. All rights reserved. · <a href="#privacy">Privacy policy</a></small>
+</footer>
+
+<script>
+{
+/* Site settings: fill these three to switch on email and social links everywhere */
+const SITE = { email: "", facebook: "", instagram: "" };
+
+const BOOKS = [
+  { id:"tk", title:"The Three Kings", sub:"A Story of Brotherhood, Betrayal, and Redemption", label:"Novel · English · Kindle and paperback", ded:"Dedicated to Kostas Martakis", intro:"An epic of brotherhood and chosen family. Two women escape to a remote island and find a wounded stranger who asks for blind trust. Their choice pulls them into a kingdom of poison, conspiracies and a contested crown, where loyalty alone makes three men kings.", line:"Brotherhood, betrayal and redemption in a war of crowns and hearts.", buy:"Buy on Amazon", url:"https://www.amazon.com/dp/B0GHZGP3L9", img:"assets/images/cover-the-three-kings.jpg", back:"assets/images/back-the-three-kings.jpg", lang:"en",
+    blurb:"Alba and Anika are sisters by heart, not by blood. When Anika's heart breaks, they flee to a remote island where no man can reach them. Or so they believe. In the rain they find Kira, wounded and on the run, who asks for blind trust and no questions. That dangerous pact pulls them into a kingdom of poison, conspiracy and a contested crown, where three men become kings through loyalty alone. An epic of chosen family, betrayal and redemption." },
+  { id:"itr", title:"I Tre Re", sub:"Una storia di fratellanza, tradimento e redenzione", label:"Romanzo · Italiano · Kindle", ded:"Dedicated to Kostas Martakis", intro:"The original Italian edition of The Three Kings, where the story of Alba, Anika and three future kings first came to life. Love, mystery, faith and redemption, told in the language Nikimena first wrote it in.", line:"The original Italian edition of The Three Kings.", buy:"Acquista su Amazon", url:"https://www.amazon.com/dp/B0FK1C5QZR", img:"assets/images/cover-i-tre-re.jpg", back:"assets/images/back-i-tre-re.jpg", lang:"it",
+    blurb:"Alba e Anika sono sorelle di cuore, non di sangue. Quando il cuore di Anika va in pezzi, le due amiche fuggono su un'isola remota dove nessun uomo potrà raggiungerle. O almeno così credono. Sotto la pioggia trovano Kira, ferito e in fuga, che chiede fiducia cieca e nessuna domanda. Quel patto pericoloso le trascina in un regno di veleni, congiure e una corona contesa, dove tre uomini diventano re per lealtà. Un romanzo di famiglia scelta, tradimento e redenzione." },
+  { id:"sos", title:"Single or Spinster", sub:"", label:"Non-fiction · English · Kindle", intro:"A witty, clear-eyed look at modern love. Nikimena asks why society turns independence into judgment, and how the labels we carry shape the way we choose and love. Not a guide to finding love at all costs, but to understanding yourself.", line:"A witty look at love, labels and the freedom to choose.", buy:"Buy on Amazon", url:"https://www.amazon.com/dp/B0GP9VP7GY", img:"assets/images/cover-single-or-spinster.jpg", back:"assets/images/back-single-or-spinster.jpg", lang:"en",
+    blurb:"Being single is a condition. Being a spinster is a label. In Single or Spinster, Nikimena Ciarleglio explores how modern society turns independence into judgment and personal choice into social pressure. With clarity, irony and psychological insight, she uncovers the hidden patterns, expectations and emotional traps that shape today's relationships. This is not a guide to finding love at all costs. It is an invitation to understand yourself, your choices and your heart. Because being single is not a failure." }
+];
+const ext = 'target="_blank" rel="noopener"';
+const alt = b => `Cover of ${b.title} by Nikimena Ciarleglio`;
+const cover = b => `<div class="cv">
+      <a class="flip" href="${b.url}" ${ext} aria-label="${b.title} on Amazon"><span class="in"><img class="fc" src="${b.img}" alt="${alt(b)}"><img class="bc" src="${b.back}" alt="Back cover of ${b.title}" loading="lazy"></span></a>
+      <button class="flb" type="button" aria-pressed="false">See back cover</button>
+      <span class="hint">Hover to see the back cover</span>
+    </div>`;
+
+document.getElementById("homeBooks").innerHTML = BOOKS.map(b => `
+  <article class="feat">
+    ${cover(b)}
+    <div>
+      <h3>${b.title}</h3>
+      <p class="lb">${b.label}</p>
+      <p class="in">${b.intro}</p>
+      ${b.ded ? `<p class="ded">${b.ded}</p>` : ""}
+      <div class="acts"><a class="btn buy" href="${b.url}" ${ext}>${b.buy}</a><a class="btn line" href="#books">Read the blurb</a></div>
+    </div>
+  </article>`).join("");
+
+document.getElementById("authorBooks").innerHTML = BOOKS.map(b => `
+  <article class="bk">
+    ${cover(b)}
+    <h3>${b.title}</h3><p>${b.line}</p>
+    ${b.ded ? `<p class="ded">${b.ded}</p>` : ""}
+    <a class="btn buy" href="${b.url}" ${ext}>${b.buy}</a>
+  </article>`).join("");
+
+document.getElementById("cards").innerHTML = BOOKS.map(b => `
+  <article class="card">
+    ${cover(b)}
+    <div lang="${b.lang}">
+      <h2>${b.title}</h2>${b.sub ? `<p class="st">${b.sub}</p>` : ""}
+      <p class="lb">${b.label}</p>
+      ${b.ded ? `<p class="ded">${b.ded}</p>` : ""}
+      <p class="bl">${b.blurb}</p>
+      <a class="btn buy" href="${b.url}" ${ext}>${b.buy}</a>
+    </div>
+  </article>`).join("");
+
+const ICON = {
+  facebook:'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></svg>',
+  instagram:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>'
+};
+const NAME = { facebook:"Facebook", instagram:"Instagram" };
+document.querySelectorAll("[data-soc]").forEach(box => {
+  const long = box.hasAttribute("data-long");
+  box.innerHTML = ["facebook","instagram"].map(k => SITE[k]
+    ? `<a href="${SITE[k]}" ${ext} aria-label="Nikimena Ciarleglio on ${NAME[k]}">${ICON[k]}${long ? `<span>${NAME[k]}</span>` : ""}</a>`
+    : `<a role="link" aria-disabled="true" aria-label="Nikimena Ciarleglio on ${NAME[k]}">${ICON[k]}${long ? `<span>${NAME[k]}</span>` : ""}</a>`).join("");
+});
+document.querySelectorAll("[data-mailline]").forEach(p => { p.hidden = !SITE.email; });
+document.querySelectorAll("[data-mail]").forEach(a => { a.textContent = SITE.email; a.href = "mailto:" + SITE.email; });
+
+const TITLES = { home:"Nikimena Ciarleglio, author", author:"About Nikimena Ciarleglio", books:"Books by Nikimena Ciarleglio", contact:"Contact Nikimena Ciarleglio", privacy:"Privacy policy, Nikimena Ciarleglio" };
+const nav = document.getElementById("nav"), menu = document.getElementById("menu");
+function show() {
+  const id = (location.hash || "#home").slice(1);
+  const page = TITLES[id] ? id : "home";
+  document.querySelectorAll("[data-page]").forEach(s => { s.hidden = s.dataset.page !== page; });
+  document.querySelectorAll(".nav a").forEach(a => a.toggleAttribute("aria-current", a.dataset.to === page) || a.setAttribute("aria-current", a.dataset.to === page ? "page" : ""));
+  document.querySelectorAll(".nav a").forEach(a => { if (a.dataset.to === page) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  document.title = TITLES[page];
+  nav.classList.remove("open"); menu.setAttribute("aria-expanded","false");
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", show);
+menu.addEventListener("click", () => { const o = nav.classList.toggle("open"); menu.setAttribute("aria-expanded", String(o)); });
+show();
+document.querySelectorAll(".flb").forEach(btn => btn.addEventListener("click", () => {
+  const cv = btn.closest(".cv"), on = cv.classList.toggle("on");
+  btn.setAttribute("aria-pressed", String(on)); btn.textContent = on ? "See front cover" : "See back cover";
+}));
+const media = document.querySelectorAll("video, audio");
+media.forEach(v => v.addEventListener("play", () => media.forEach(o => { if (o !== v) o.pause(); })));
+window.addEventListener("hashchange", () => media.forEach(v => v.pause()));
+
+const f = document.getElementById("cf"), done = document.getElementById("cf-done"), err = document.getElementById("cf-err");
+const val = id => document.getElementById(id).value.trim();
+f.addEventListener("submit", e => {
+  e.preventDefault();
+  if (val("cf-web")) return;
+  const name = val("cf-name"), email = val("cf-email"), msg = val("cf-msg"), subj = val("cf-subject") || "Message from the website";
+  if (!name || !msg) { err.textContent = "Please add your name and a message."; return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = "Please enter a valid email address."; return; }
+  if (!document.getElementById("cf-ok").checked) { err.textContent = "Please tick the box to agree to the privacy policy."; return; }
+  err.textContent = "";
+  const body = `${msg}\n\n${name}\n${email}`;
+  document.getElementById("cf-text").textContent = `Subject: ${subj}\n\n${body}`;
+  const mail = document.getElementById("cf-mail");
+  if (SITE.email) {
+    document.getElementById("cf-note").textContent = `Send it to Nikimena at ${SITE.email}. If your email app does not open, copy the message and paste it into a new email.`;
+    mail.href = `mailto:${SITE.email}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+    mail.hidden = false;
+  } else {
+    document.getElementById("cf-note").textContent = "Copy your message below. Direct email delivery switches on once the site's contact address is connected.";
+    mail.hidden = true;
+  }
+  f.hidden = true; done.hidden = false;
+});
+document.getElementById("cf-copy").addEventListener("click", async e => {
+  try { await navigator.clipboard.writeText(document.getElementById("cf-text").textContent); e.target.textContent = "Copied"; }
+  catch { e.target.textContent = "Select the text to copy"; }
+});
+document.getElementById("cf-new").addEventListener("click", () => { f.reset(); done.hidden = true; f.hidden = false; });
+}
+</script>
+</body>
+</html>
